@@ -50,6 +50,8 @@ INSTALLED_APPS = [
     'apps.notifications',
     'apps.ai_service',
 
+    'core',
+
     # Third-party apps
     "widget_tweaks",
 ]

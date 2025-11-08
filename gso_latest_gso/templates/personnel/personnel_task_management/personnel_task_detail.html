@@ -18,6 +18,16 @@
           <p><strong class="text-secondary">Requestor:</strong> {{ task.full_name }}</p>
           <p><strong class="text-secondary">Requesting Office:</strong> {{ task.requestor.department }}</p>
           <p><strong class="text-secondary">Unit:</strong> {{ task.unit|title }}</p>
+          <p><strong class="text-secondary">Attachment:</strong><br>
+            {% if task.attachment %}
+              <a href="{{ task.attachment.url }}" target="_blank">
+                <img src="{{ task.attachment.url }}" alt="Attachment"
+                     style="max-width: 200px; height: auto; border-radius: 8px; cursor: pointer;">
+              </a>
+            {% else %}
+              <span class="text-muted">No attachment provided.</span>
+            {% endif %}
+          </p>
         </div>
       </div>
 
